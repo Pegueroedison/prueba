@@ -1,0 +1,16 @@
+{
+  "name": "Nexus Demo",
+  "short_name": "Nexus",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f6f5fb",
+  "theme_color": "#5c4de0",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

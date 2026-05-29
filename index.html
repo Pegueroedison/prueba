@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5c4de0">
+  <meta name="description" content="Nexus — Tu comunidad de aprendizaje colaborativo">
+  <title>Inicio — Nexus</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<!-- SPLASH -->
+<div id="splashScreen" class="splash-screen">
+  <div class="topbar-logo-mark" style="width:52px;height:52px;border-radius:14px;">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+  </div>
+  <div class="splash-logo">Nexus</div>
+  <div class="splash-spinner"></div>
+</div>
+
+<!-- OFFLINE BANNER -->
+<div id="offlineBanner" class="offline-banner">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+  Sin conexión
+</div>
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <a href="index.html" class="topbar-logo">
+    <div class="topbar-logo-mark">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    </div>
+    Nexus
+  </a>
+  <div class="topbar-search">
+    <div class="input-group">
+      <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input class="input" type="search" placeholder="Buscar en la comunidad...">
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <button class="nav-icon-btn" onclick="location.href='pages/notifications.html'" title="Notificaciones">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      <span class="nav-badge notif-count">3</span>
+    </button>
+    <button class="nav-icon-btn" onclick="location.href='pages/chat.html'" title="Mensajes">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span class="nav-badge" style="background:var(--success)">2</span>
+    </button>
+    <button class="theme-toggle" data-theme-toggle title="Cambiar tema"></button>
+    <div style="position:relative;">
+      <div class="avatar-menu-btn" data-dropdown-trigger="userMenu">
+        <div class="avatar avatar-md avatar-placeholder">AR</div>
+      </div>
+      <div class="dropdown-menu" id="userMenu">
+        <div class="dropdown-header">
+          <div class="t-label t-primary">Ana Rodríguez</div>
+          <div class="t-caption t-tertiary">@ana_r</div>
+        </div>
+        <div class="dropdown-divider"></div>
+        <a href="pages/my-profile.html" class="dropdown-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Mi perfil
+        </a>
+        <a href="pages/admin.html" class="dropdown-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Panel Admin
+        </a>
+        <div class="dropdown-divider"></div>
+        <a href="pages/login.html" class="dropdown-item danger">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>Cerrar sesión
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<nav class="sidebar">
+  <a href="index.html" class="sidebar-item active">
+    <svg class="sidebar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Inicio
+  </a>
+  <a href="pages/forum.html" class="sidebar-item">
+    <svg class="sidebar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Foro
+  </a>
+  <a href="pages/practice.html" class="sidebar-item">
+    <svg class="sidebar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>Práctica
+  </a>
+  <a href="pages/friends.html" class="sidebar-item">
+    <svg class="sidebar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Amigos
+    <span class="sidebar-item-badge badge badge-danger">1</span>
+  </a>
+  <a href="pages/chat.html" class="sidebar-item">
+    <svg class="sidebar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Mensajes
+    <span class="sidebar-item-badge badge badge-accent">2</span>
+  </a>
+  <a href="pages/notifications.html" class="sidebar-item">
+    <svg class="sidebar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notificaciones
+    <span class="sidebar-item-badge badge badge-danger notif-count">3</span>
+  </a>
+  <div class="sidebar-section-label">Contenido</div>
+  <a href="pages/blogs.html" class="sidebar-item">
+    <svg class="sidebar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Blogs
+  </a>
+  <div class="sidebar-spacer"></div>
+  <a href="pages/admin.html" class="sidebar-item">
+    <svg class="sidebar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Panel Admin
+  </a>
+  <a href="pages/my-profile.html" class="sidebar-item">
+    <div class="avatar avatar-sm avatar-placeholder" style="width:18px;height:18px;font-size:0.55rem;border:none;">AR</div>Mi perfil
+  </a>
+</nav>
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bottom-nav-item active">
+      <div class="bottom-nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+      <span class="bottom-nav-label">Inicio</span>
+    </a>
+    <a href="pages/forum.html" class="bottom-nav-item">
+      <div class="bottom-nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+      <span class="bottom-nav-label">Foro</span>
+    </a>
+    <a href="pages/practice.html" class="bottom-nav-item">
+      <div class="bottom-nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></div>
+      <span class="bottom-nav-label">Práctica</span>
+    </a>
+    <a href="pages/chat.html" class="bottom-nav-item">
+      <div class="bottom-nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="bottom-nav-indicator"></span></div>
+      <span class="bottom-nav-label">Chat</span>
+    </a>
+    <a href="pages/my-profile.html" class="bottom-nav-item">
+      <div class="bottom-nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+      <span class="bottom-nav-label">Perfil</span>
+    </a>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="page-wrapper">
+  <main class="page-content">
+    <div class="page-container">
+
+      <!-- CAROUSEL -->
+      <div class="carousel-wrapper" id="mainCarousel">
+        <!-- Slide 1 -->
+        <div class="carousel-slide active">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#5c4de0 0%,#e06b4d 100%);"></div>
+          <div class="carousel-overlay">
+            <h2 class="carousel-title">Bienvenidos a Nexus</h2>
+            <p class="carousel-desc">Tu plataforma de aprendizaje colaborativo. Comparte, aprende y crece con tu comunidad.</p>
+            <a href="pages/forum.html" class="btn btn-primary btn-sm">Explorar comunidad</a>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="carousel-slide">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#0f0e0c 0%,#2a2825 50%,#5c4de0 100%);"></div>
+          <div class="carousel-overlay">
+            <h2 class="carousel-title">Práctica en Vivo</h2>
+            <p class="carousel-desc">Sesiones interactivas en tiempo real con profesores y compañeros. Hoy a las 7:00 PM.</p>
+            <a href="pages/practice.html" class="btn btn-primary btn-sm">Ver horario</a>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="carousel-slide">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#2e9e6b 0%,#5c4de0 100%);"></div>
+          <div class="carousel-overlay">
+            <h2 class="carousel-title">Recursos y Blogs</h2>
+            <p class="carousel-desc">Encuentra guías, artículos y material de estudio preparado por la comunidad.</p>
+            <a href="pages/blogs.html" class="btn btn-primary btn-sm">Ver recursos</a>
+          </div>
+        </div>
+        <!-- Controls -->
+        <button class="carousel-btn carousel-btn-prev">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="carousel-btn carousel-btn-next">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <div class="carousel-dots">
+          <div class="carousel-dot active"></div>
+          <div class="carousel-dot"></div>
+          <div class="carousel-dot"></div>
+        </div>
+      </div>
+
+      <!-- HOME GRID -->
+      <div class="home-grid">
+        <!-- LEFT COLUMN -->
+        <div>
+          <!-- Quick Access -->
+          <div class="section-title">
+            Acceso rápido
+          </div>
+          <div class="quick-access-grid" style="margin-bottom:var(--space-6);">
+            <a href="pages/forum.html" class="quick-access-card">
+              <div class="quick-access-icon" style="background:var(--accent-soft);color:var(--accent);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <span class="quick-access-label">Foro</span>
+            </a>
+            <a href="pages/practice.html" class="quick-access-card">
+              <div class="quick-access-icon" style="background:var(--danger-soft);color:var(--danger);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+              </div>
+              <span class="quick-access-label">Práctica</span>
+            </a>
+            <a href="pages/blogs.html" class="quick-access-card">
+              <div class="quick-access-icon" style="background:var(--success-soft);color:var(--success);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </div>
+              <span class="quick-access-label">Blogs</span>
+            </a>
+            <a href="pages/friends.html" class="quick-access-card">
+              <div class="quick-access-icon" style="background:var(--warning-soft);color:var(--warning);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="quick-access-label">Amigos</span>
+            </a>
+            <a href="pages/chat.html" class="quick-access-card">
+              <div class="quick-access-icon" style="background:var(--info-soft);color:var(--info);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <span class="quick-access-label">Mensajes</span>
+            </a>
+            <a href="pages/notifications.html" class="quick-access-card">
+              <div class="quick-access-icon" style="background:var(--accent-2-soft);color:var(--accent-2);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              </div>
+              <span class="quick-access-label">Alertas</span>
+            </a>
+          </div>
+
+          <!-- Recent Posts -->
+          <div class="section-title">
+            Publicaciones recientes
+            <a href="pages/forum.html" class="btn btn-ghost btn-sm">Ver todo</a>
+          </div>
+
+          <div class="post-feed">
+            <!-- Post Card 1 -->
+            <div class="post-card card-hover" onclick="location.href='pages/post-view.html'">
+              <div class="post-card-header">
+                <div class="avatar avatar-md avatar-placeholder">CM</div>
+                <div class="post-author-info flex-1 min-w-0">
+                  <div class="post-author-name">Carlos Méndez</div>
+                  <div class="post-author-meta">
+                    <span>@carlos_m</span>
+                    <span>·</span>
+                    <span>hace 2h</span>
+                    <span class="badge badge-accent" style="margin-left:4px;">Bases de Datos</span>
+                  </div>
+                </div>
+                <button class="btn btn-ghost btn-icon btn-sm" onclick="event.stopPropagation()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                </button>
+              </div>
+              <h3 class="post-title">¿Cómo optimizar consultas SQL en grandes volúmenes?</h3>
+              <p class="post-excerpt">Comparto algunas técnicas que aprendí para mejorar el rendimiento de consultas con millones de registros. Incluye índices, particionamiento y estrategias de caché...</p>
+              <div class="post-actions">
+                <button class="post-action-btn" onclick="event.stopPropagation()">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  <span>24</span>
+                </button>
+                <button class="post-action-btn" onclick="event.stopPropagation()">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <span>8</span>
+                </button>
+                <button class="post-action-btn post-action-btn.saved ml-auto-action" onclick="event.stopPropagation()" style="margin-left:auto;">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Post Card 2 — with PDF -->
+            <div class="post-card card-hover" onclick="location.href='pages/post-view.html'">
+              <div class="post-card-header">
+                <div class="avatar avatar-md avatar-placeholder" style="background:var(--success-soft);color:var(--success);">MT</div>
+                <div class="post-author-info flex-1 min-w-0">
+                  <div class="post-author-name">María Torres</div>
+                  <div class="post-author-meta">
+                    <span>@maria_t</span>
+                    <span>·</span>
+                    <span>hace 5h</span>
+                    <span class="badge badge-accent" style="margin-left:4px;">Cálculo</span>
+                  </div>
+                </div>
+                <button class="btn btn-ghost btn-icon btn-sm" onclick="event.stopPropagation()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                </button>
+              </div>
+              <h3 class="post-title">Resolución de integrales impropias — resumen completo</h3>
+              <p class="post-excerpt">Subí el PDF con todos los métodos vistos en clase más ejercicios resueltos.</p>
+              <div class="post-pdf-preview">
+                <svg class="post-pdf-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                <div class="flex-1 min-w-0">
+                  <div class="t-label t-primary truncate">integrales_impropias.pdf</div>
+                  <div class="t-caption t-tertiary">2.3 MB</div>
+                </div>
+                <button class="btn btn-secondary btn-sm" onclick="event.stopPropagation()">Ver</button>
+              </div>
+              <div class="post-actions">
+                <button class="post-action-btn liked" onclick="event.stopPropagation()" style="color:var(--danger);">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  <span>41</span>
+                </button>
+                <button class="post-action-btn" onclick="event.stopPropagation()">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <span>15</span>
+                </button>
+                <button class="post-action-btn" onclick="event.stopPropagation()" style="color:var(--accent);margin-left:auto;">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div style="text-align:center;margin-top:var(--space-5);">
+            <a href="pages/forum.html" class="btn btn-secondary">Ver más publicaciones</a>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div style="display:flex;flex-direction:column;gap:var(--space-5);">
+
+          <!-- Live session teaser -->
+          <div class="card" style="border-color:var(--border-accent);background:var(--accent-soft);">
+            <div class="card-body">
+              <div class="flex items-center gap-3 mb-4">
+                <div class="live-badge">
+                  <span class="live-dot"></span>
+                  EN VIVO
+                </div>
+                <span class="t-caption t-secondary">Hoy 7:00 PM</span>
+              </div>
+              <div class="t-subtitle t-primary" style="margin-bottom:var(--space-2);">Sistemas de Colas M/M/c</div>
+              <div class="t-body-sm t-secondary" style="margin-bottom:var(--space-4);">Prof. Aldrin Pérez · Análisis avanzado con múltiples servidores</div>
+              <a href="pages/practice.html" class="btn btn-primary w-full">Ver sesión</a>
+            </div>
+          </div>
+
+          <!-- Info Blocks -->
+          <div>
+            <div class="section-title">Avisos</div>
+            <div style="display:flex;flex-direction:column;gap:var(--space-3);">
+              <div class="info-block">
+                <div class="info-block-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3zm-8.27 4a2 2 0 0 1-3.46 0"/></svg>
+                </div>
+                <div class="info-block-body">
+                  <div class="t-label t-primary">Entrega de Tarea 3.2</div>
+                  <div class="t-caption t-secondary">Viernes 31 de mayo — Método Simplex revisado</div>
+                </div>
+              </div>
+              <div class="info-block">
+                <div class="info-block-icon" style="background:var(--success-soft);color:var(--success);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div class="info-block-body">
+                  <div class="t-label t-primary">Resultados publicados</div>
+                  <div class="t-caption t-secondary">Examen parcial de Cálculo II — Sección A</div>
+                </div>
+              </div>
+              <div class="info-block">
+                <div class="info-block-icon" style="background:var(--warning-soft);color:var(--warning);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </div>
+                <div class="info-block-body">
+                  <div class="t-label t-primary">Mantenimiento programado</div>
+                  <div class="t-caption t-secondary">Domingo 2 AM – 4 AM. Plataforma no disponible.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Suggested blog -->
+          <div>
+            <div class="section-title">Blog destacado</div>
+            <div class="blog-card" onclick="location.href='pages/blogs.html'">
+              <div class="blog-card-cover" style="aspect-ratio:16/8;background:linear-gradient(135deg,var(--accent-soft),var(--bg-surface-3));display:flex;align-items:center;justify-content:center;">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--text-tertiary)" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-card-title">Guía completa de sistemas de colas</div>
+                <div class="blog-card-excerpt">Todo lo que necesitas saber sobre M/M/1 y M/M/c con ejemplos prácticos.</div>
+                <div class="t-caption t-tertiary" style="margin-top:8px;">15 mayo 2025</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<!-- FAB (mobile — create post) -->
+<button class="fab" onclick="location.href='pages/create-post.html'" title="Nueva publicación">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
